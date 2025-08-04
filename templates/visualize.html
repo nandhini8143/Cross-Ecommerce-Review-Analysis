@@ -1,0 +1,9 @@
+<h2>Comparison for "{{ product }}"</h2>
+
+{% if combined_chart %}
+    <img src="data:image/png;base64,{{ combined_chart }}" alt="Combined Sentiment Chart">
+{% else %}
+    <p>There are no reviews available.</p>
+{% endif %}
+
+<a href="{% url 'home' %}">Back to Home</a>
